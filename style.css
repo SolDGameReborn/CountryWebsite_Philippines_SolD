@@ -1,22 +1,55 @@
-nav{
-  padding:20px
-}
 
-nav a{
+
+.container a{
   color:black;
-  margin:0 10px 0 10px;
-  padding: 30px;
   display:inline-block;
-  width:20%;
+  margin:0px 20px;
   text-align:center;
   background-color: beige;
+  flex:1;
+  height:50px;
 }
 
 .container{
   display:flex;
+  /* border:1px solid black; */
+}
+.center{
+  justify-content: center;
+  align-items: center;
 }
 
 #main{
   flex:1;
 }
 
+#left div{
+  padding: 30px;
+}
+
+#right div{
+  padding: 30px;
+}
+
+#center p{
+  padding:20px;
+  font-size:30px;
+  color:white;
+}
+
+#footer{
+   background-color:beige;
+   color:black;
+   padding:3px;
+   justify-content:center;
+   text-align:center;
+}
+
+#banner{
+  font-size:60px;
+  background-color:beige;
+}
+
+body{
+  background-color:black;
+}
