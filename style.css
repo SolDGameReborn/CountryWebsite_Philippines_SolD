@@ -23,6 +23,8 @@
   flex:1;
 }
 
+
+
 #left div{
   padding: 30px;
 }
@@ -35,6 +37,34 @@
   padding:20px;
   font-size:30px;
   color:white;
+}
+
+#main2{
+  flex:1;
+}
+
+#center2 p{
+  padding:20px;
+  font-size:30px;
+  color:black;
+  background-color: beige;
+}
+
+#main3{
+  flex:1;
+  margin:0px 20px;
+}
+
+#left3 div{
+  padding: 30px;
+}
+
+#right3 div{
+  padding: 30px;
+}
+
+#center3 div{
+  padding:30px;
 }
 
 #footer{
