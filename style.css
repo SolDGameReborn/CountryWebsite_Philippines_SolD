@@ -1,4 +1,7 @@
-
+.container a:hover{
+  color:blue;
+  filter:brightness(75%);
+}
 
 .container a{
   color:black;
@@ -50,7 +53,7 @@
 
 #main3{
   flex:1;
-  margin:0px 20px;
+  margin:40px;
 }
 
 #left3 div{
@@ -106,9 +109,16 @@
   padding:30px;
 }
 
+#FoodMain1{
+  flex:1;
+}
 
-
-
+#FoodCenter1 img{
+  padding:30px;
+  justify-content: center;
+  align-items: center
+  
+}
 
 #banner{
   font-size:60px;
