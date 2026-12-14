@@ -26,18 +26,21 @@
   flex:1;
 }
 
-#left div{
+#left {
   padding: 30px;
+  flex:1;
 }
 
-#right div{
+#right {
   padding: 30px;
+  flex:1;
 }
 
-#center p{
+#center {
   padding:20px;
   font-size:30px;
   color:white;
+  flex:2;
 }
 
 #main2{
@@ -56,16 +59,19 @@
   margin:40px;
 }
 
-#left3 div{
+#left3 {
   padding: 30px;
+  flex:1;
 }
 
-#right3 div{
+#right3 {
   padding: 30px;
+  flex:1;
 }
 
-#center3 div{
+#center3 {
   padding:30px;
+  flex:1;
 }
 
 #footer{
@@ -80,8 +86,9 @@
   flex:1;
 }
 
-#GameRight img{
+#GameRight {
   padding:30px;
+  flex:1;
 }
 
 #GameRight p{
@@ -105,20 +112,65 @@
   flex:1;
 }
 
-#GameRight2 img{
+#GameLeft3 {
   padding:30px;
+  flex:1;
+}
+
+#GameRight3 {
+  padding:30px;
+  flex:1;
 }
 
 #FoodMain1{
   flex:1;
 }
 
-#FoodCenter1 img{
+#FoodCenterLeft1 {
   padding:30px;
-  justify-content: center;
-  align-items: center
-  
+  flex:1;
 }
+
+#FoodCenterCenter1 {
+  padding:30px;
+  flex:1;
+}
+
+#FoodCenterRight1 {
+  padding:30px;
+  flex:1;
+}
+
+#FoodMain2{
+  flex:1;
+}
+
+#FoodCenterLeft2 {
+  color:white;
+  padding:30px;
+  font-size:30px;
+  flex:1;
+}
+
+#FoodCenterCenter2 {
+  color:white;
+  padding:30px;
+  font-size:30px;
+  flex:1;
+}
+
+#FoodCenterRight2 {
+  color:white;
+  padding:30px;
+  font-size:30px;
+  flex:1;
+}
+
+
+
+
+
+
 
 #banner{
   font-size:60px;
