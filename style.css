@@ -146,26 +146,42 @@
 }
 
 #FoodCenterLeft2 {
-  color:white;
+  color:black;
   padding:30px;
   font-size:30px;
   flex:1;
+  background-color:beige;
 }
 
 #FoodCenterCenter2 {
-  color:white;
+  color:black;
   padding:30px;
   font-size:30px;
   flex:1;
+  background-color:beige;
 }
 
 #FoodCenterRight2 {
+  color:black;
+  padding:30px;
+  font-size:30px;
+  flex:1;
+  background-color:beige;
+}
+
+#FoodCenterLeft3 {
   color:white;
   padding:30px;
   font-size:30px;
   flex:1;
 }
 
+#FoodCenterRight3 {
+  color:white;
+  padding:30px;
+  font-size:30px;
+  flex:1;
+}
 
 
 
