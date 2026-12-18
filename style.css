@@ -186,6 +186,25 @@
   flex:1;
 }
 
+#GalleryLeft1 {
+  padding:30px;
+  flex:1;
+}
+
+#GalleryCenter1 {
+  padding:30px;
+  flex:1;
+}
+
+#GalleryRight1 {
+  padding:30px;
+  flex:1;
+}
+
+
+
+
+
 #banner{
   font-size:60px;
   background-color:beige;
